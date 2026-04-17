@@ -1,0 +1,21 @@
+# Core: Anthropic SDK
+anthropic>=0.25.0
+
+# Audio input
+pyaudio>=0.2.14
+SpeechRecognition>=3.10.0
+
+# Text-to-speech (offline, no API key needed)
+pyttsx3>=2.90
+
+# Environment variable loading
+python-dotenv>=1.0.0
+
+# ---- Optional: local Whisper STT (heavier, ~1GB model download) ----
+# Uncomment and set JARVIS_STT_ENGINE=whisper to use
+# openai-whisper>=20231117
+# torch>=2.0.0
+
+# ---- Optional: Google TTS (better voice, requires internet) ----
+# Uncomment and set JARVIS_TTS_ENGINE=gtts to use
+# gTTS>=2.5.0
